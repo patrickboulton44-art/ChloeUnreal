@@ -1,0 +1,31 @@
+# Unreal Engine build artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+.idea/
+
+# Generated project files
+*.xcodeproj/
+*.xcworkspace/
+*.sln
+*.suo
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# Build output
+*.target
+*.modules
+*.exp
+*.lib
+*.pdb
+*.dll
+*.dylib
+*.so
+
+# OS noise
+.DS_Store
+Thumbs.db
